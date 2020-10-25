@@ -3,6 +3,7 @@ This guide is mostly a copy from the old guide on Google Code, with a few
 updates. Sections that still need to be reviewed/updated are marked.
 
 ## Introduction
+
 This document is a platform-independent guide to setting up and installing your
 own local instance of the l1j-en Lineage server.
 
@@ -20,9 +21,15 @@ side. Most people can get away without looking at a line of code though.  We
 are not responsible for anything that you do to your computer.
 
 ## Choosing an Update Method
-You basically have 3 options:
 
-## Method 1: Using a Milestone Build
+### Method 1: Tracking Current
+
+This is the default setup assumed in most of this document. You'll clone the
+source here on GitHub, follow the instructions for manually creating or
+updating your server, then when new changes are made, you'll apply the database
+changes new to you and rebuild the server codebase.
+
+### Method 2: Using a Milestone Build
 
 Note that at the current time, no milestone build is available for the S3ep1
 client. This is due to Google Code disabling adding new downloads.  So, we're
@@ -39,32 +46,35 @@ progress has been made, large amounts of code have been merged in, or a major
 client version becomes supported.
 
 To use a milestone build, grab the latest release from the
-~~[Releases](https://github.com/l1j/en/releases)~~. Then use the l1jdb_mX.sql
-file (where X is the number of the milestone) to build your database in
-MySQL. Once you've done this, jump to the configuration section below for the
-rest of the setup process.
+~~[Releases](https://github.com/l1j-en/classic/releases)~~. Then use the
+l1jdb_mX.sql file (where X is the number of the milestone) to build your
+database in MySQL. Once you've done this, jump to the configuration section
+below for the rest of the setup process.
 
 If you want to run a permanent server that gets updated regularly or if you
 just want to keep up with the latest changes, then ignore the previous text in
 this section and go with the manual tracking.
 
-## Method 2: Tracking Current
-This is the default setup assumed in most of this document. You'll grab the
-source either here or on GitHub?, follow the instructions for manually creating
-or updating your server, then when new changes are made, you'll apply the
-database changes new to you and rebuild the server codebase.
+### Method 3: Using a Config Manager
 
-## Method 3: Using a Config Manager
-A new possibility recently opened up by some contributors is to use a tool like
-Vagrant to automate the deployment of the server and database. These have both
-upsides (like sparing you from typing in a lot of commands and ensuring the
-proper order of them) and some downsides (like limiting you to deployment on a
-VM). See the l1j-vagrant project page to explore this option.
+You can also use a tool like Vagrant to automate the deployment of the server
+and database. These have both upsides (like sparing you from typing in a lot of
+commands and ensuring the proper order of them) and some downsides (like
+limiting you to deployment on a VM). See the l1j-vagrant project page to
+explore this option.
 
 There is some interest in posting pre-built VM images with the server and
 database installed. If this comes to fruition, links will be provided here.
 
+### Method 4: Using a Docker container
+
+Another option is to deploy into a Docker container.  This gives you all the
+benefits of containers with the typical downsides.  Bradbeam created [this
+Dockerfile](https://gist.github.com/bradbeam/bc814a863d6f0ea184368858453501b1)
+which can get you started with some minor edits.
+
 ## The Game Client
+
 Hopefully, you already have a copy of the last US client that you saved before
 the US servers went offline. If not, you can still find copies of it
 online. What you want is the Tikal/Antharas client, originally distributed as a
@@ -95,6 +105,7 @@ Once you've got your client in order, you'll need something for it to connect
 to. That's where this project has you covered.
 
 ## Accessing the Repository
+
 To download the files contained in this repository, follow the instructions on
 the GitLab help pages to setup your environment.  You can also use GitHub's git
 guides.
@@ -103,6 +114,7 @@ Some OSes come with Git already installed, but usually this involves installing
 Git as a package.  You'll probably want a decent text editor or IDE as well.
 
 ## Setting up your Environment (TODO: review/update)
+
 Like most MMOs, Lineage operates on a client-server, or n-tiered architecture
 (where n=3). These tiers consist of the presentation layer: the client, the
 application layer: the server, and the data layer: the database. The official
@@ -154,6 +166,7 @@ these aren't necessary and you can complete any database task using the
 prepackaged client from the command line.
 
 ## Installing
+
 If you want to use the provided Ant build, simply run "ant" in the project
 root. This will by default generate output in the form of a file named
 l1jen.jar. The server should compile without any errors. Some warnings may be
@@ -247,6 +260,7 @@ Some common problems are encountered here:
   branch uses S3ep1).
 
 ## Making Modifications
+
 So, you now have your own server up and running. If you did everything
 correctly, you should have a clean slate copy of what is currently in
 production on several live private servers (minus any player data, of
@@ -272,6 +286,7 @@ less difference between your upstream that you'll have to factor into every
 merge. See the main page of this project to get the full details.
 
 ## Getting Further Help
+
 If you run into problems setting the server up, you can probably get help on
 #l1j on Freenode. You can also e-mail l1j-en@googlegroups.com or join the
 [Google Group](https://groups.google.com/forum/#!forum/l1j-en).  This group is
@@ -287,6 +302,7 @@ least some level of comfort with Java, which is what the server tier is written
 in.
 
 ## Helping Others
+
 If you've made it through and set everything up, then congrats. However, there
 seem to be a large supply of others who always seem to have problems. One way
 to help them is to contribute alternative guides. Several other setup guides

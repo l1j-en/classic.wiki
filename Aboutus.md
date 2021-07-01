@@ -6,10 +6,10 @@ known as lindc). It is an English language merger of various L1J variants
 server/database features, administrative/security/logging features, and
 English-translated content.
 
-Several servers are using this project as their active codebase. The longest
-running server currently known (without a wipe) can be found at
-[Lineage Resurrection](http://www.zelgo.net).  It is a continuation of the
-"official" public server effort for this project, following WestKnights,
+Several servers are using this project as their active codebase.  This team is
+no longer running an official public server, however.  The most recent server
+was [Lineage Resurrection](http://www.zelgo.net), which was a continuation of
+the "official" public server effort for this project, following WestKnights,
 Lineage Retribution, and before that, LineageDC.
 
 # How to Contact Us
@@ -18,13 +18,13 @@ The developers of l1j-en can be found on:
 - [Lineage Resurrection Forums](https://www.zelgo.net/linweb/forum/index) - The
   forum of l1j-en's primary public server.  The best place if you have server
   support needs, want gameplay advice, or are just lonely.
-- #l1j on freenode: Either use your favorite IRC client or connect via your
-  browser with [Freenode's web interface](https://webchat.freenode.net/).  IRC
-  is the primary means by which the team, project users, and others discuss the
-  future of the project and keep in touch.
+- #l1j on libera: Either use your favorite IRC client or connect via your
+  browser with [Libera's web interface](https://web.libera.chat/).  IRC is the
+  primary means by which the team, project users, and others discuss the future
+  of the project and keep in touch.
 - [l1j-en Google Group](http://groups.google.com/group/l1j-en) - Google Groups
-  aren't really popular anymore, but occasionally people still occasionally
-  post on this one.
+  aren't really popular anymore, but occasionally people still post on this
+  one.
 
 Note that, all of the developers, testers, and community support personnel for
 the project are both very few in number and have other pressing concerns in

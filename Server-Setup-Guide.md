@@ -288,7 +288,7 @@ merge. See the main page of this project to get the full details.
 ## Getting Further Help
 
 If you run into problems setting the server up, you can probably get help on
-#l1j on Freenode. You can also e-mail l1j-en@googlegroups.com or join the
+#l1j on libera.chat. You can also e-mail l1j-en@googlegroups.com or join the
 [Google Group](https://groups.google.com/forum/#!forum/l1j-en).  This group is
 still marginally active, but less so now due to support being dropped for
 Google Groups.  If you've found what you're sure is a bug with the project

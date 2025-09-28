@@ -70,11 +70,11 @@ database installed. If this comes to fruition, links will be provided here.
 
 Another option is to deploy into a Docker container. This gives you all the
 benefits of containers with the typical downsides.
-This repository includes `docker-compose.yaml` and `Dockerfile` ready to be deployed with docker compose
+This repository includes `docker-compose.yaml` and `Dockerfile` ready to be deployed with docker compose.
 
 `docker compose up --build` will:
 1. Get all the necessary libraries and apps (MariaDB, java, ant, etc.)
-2. Build `l1j-en1` server (ant build).
+2. Build `l1j-en` server (ant build).
 3. Create the DB and execute all the init `.sql` scripts.
 4. Launch `phpmyadmin` and `nginx` (8081 for web access to db and 2000 for l1j-en server)
 5. Launch `l1j-en` server.

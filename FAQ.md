@@ -329,12 +329,18 @@ See the [About Us](Aboutus) page for some info on current ancillary efforts.
 
 ## Castle sieges don't work!
 
-They work, you just need to set them up properly. If this is on your own
-server, to do so, shutdown the server then manually set the castle ownership to
-a test/gm prince by changing that bp's hasCastle value in `clan_data`. Log in as
-that char to verify that he does in fact own the castle (you should see a crown
-over his head and be able to use BP return scrolls). Then, shut the server down
-again and set the castle's `war_time` to the near future in local time. Other
-princes should now be able to declare as long as they follow the normal game
-rules for being able to do so. Do this for all of your castles until player bps
-own all of them.
+UPDATED ON 2025/9/29
+
+They work, you just need to manually enable them in the database. If 
+this is on your own server, to do so, shutdown the server then manually enable 
+them on the table `checkwartime`. This will update castle's `war_time` (castle table)
+to 4 days (WarInterval property in altsettings.properties) from `now`. `war_time` in
+UTC by default (TimeZone property in server.properties).
+
+If you want to trigger the
+siege `now` then update `war_time` accordangly. Siege will start only whenever `now`
+is in between `war_time` and `war_time` + 2 hours (WarTime property in altsettings.properties).
+
+If there is no owner (first time taking the castle) there is no need to declare war.
+Just wait for `war_time` to trigger the siege and take down the doors, take down the tower 
+and claim the crown for your pledge :)

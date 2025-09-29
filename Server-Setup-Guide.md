@@ -112,9 +112,9 @@ There are two connector options:
   how to get this working.
 - The new connector: This is a much improved connector with many long-desired
   features, such as windowed-mode and working mob colors.  This is the
-  recommended connector for use.  A link will be forthcoming for the source for
-  this, but in the meantime you can extract it from the Lineage Resurrection
-  installer, if you don't mind downloading that.
+  recommended connector for use. You can find it in [l1j-en/launcher](https://github.com/l1j-en/launcher)
+  repository. Checkout `standalone` branch and build the solution. `lanucher.exe` must be in the same folder
+  where `login.dll` is located (the game client).
 
 Once you've got your client in order, you'll need something for it to connect
 to. That's where this project has you covered.

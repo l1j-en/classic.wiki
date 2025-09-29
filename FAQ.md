@@ -326,10 +326,9 @@ to get major development back on track.
 See the [About Us](Aboutus) page for some info on current ancillary efforts.
 
 # Using L1J-En
+**UPDATED ON 2025/9/29**
 
 ## Castle sieges don't work!
-
-UPDATED ON 2025/9/29
 
 They work, you just need to manually enable them in the database. If 
 this is on your own server, to do so, shutdown the server then manually enable 
@@ -338,9 +337,17 @@ to 4 days (WarInterval property in altsettings.properties) from `now`. `war_time
 UTC by default (TimeZone property in server.properties).
 
 If you want to trigger the
-siege `now` then update `war_time` accordangly. Siege will start only whenever `now`
+siege `now` then update `war_time` accordingly. Siege will start only whenever `now`
 is in between `war_time` and `war_time` + 2 hours (WarTime property in altsettings.properties).
 
 If there is no owner (first time taking the castle) there is no need to declare war.
 Just wait for `war_time` to trigger the siege and take down the doors, take down the tower 
 and claim the crown for your pledge :)
+
+## It's 2025 and game client suddenly start to crash right after login!! (GAMETIME ISSUE)
+
+We added `GameTimeShift` property in server.properties to trick the gametime back to 2013 
+for old clients that doesn't expect to be running `now` (2025+)
+
+This only affects the time sent back to the client, not the real server time. More info in
+**server.properties**.

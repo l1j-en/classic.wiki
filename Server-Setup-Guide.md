@@ -79,6 +79,9 @@ This repository includes `docker-compose.yaml` and `Dockerfile` ready to be depl
 4. Launch `phpmyadmin` and `nginx` (8081 for web access to db and 2000 for l1j-en server)
 5. Launch `l1j-en` server.
 
+(optional) A certbot container is ready to be used to request `ssl certificate` to enable phpmyadmin to use https.
+More info inside `nginx.conf`.
+
 NOTE: Is necessary to copy `.env.template` to a new file `.env`. This file is used by 
 docker compose to access several user credentials (db_name, db_user, db_password....)
 

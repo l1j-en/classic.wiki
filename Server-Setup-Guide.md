@@ -137,36 +137,9 @@ Lineage 1 servers, as run by NCSoft, break out the server into components
 including the NPC server and login server. Here, these functions are all
 handled by a single, monolithic server.
 
-The server is written in Java. If using a pre-built milestone, you'll only need
-a JRE installation of v1.6 or greater. Most Windows and OSX users will already
-have this installed. You may need to set system/user environmental variables to
-ensure that your PATH includes the directory for the JRE executables. If you
-intend to compile the latest source, you'll need the Java SE Development Kit
-(also called the JDK). Compilation of the source can be done without an IDE,
-but an Eclipse-compatible .project file and an Ant build directive are already
-provided to make this much easier. Alternatively, if you want the latest source
-but don't feel like installing a huge IDE, just install the Apache Ant build
-manager and run the build from the command line. Other IDEs can also be used,
-and project files for these may be provided later (if you create one for your
-favorite IDE, feel free to send it in).
+The server is written in Java. If using a pre-built milestone, you'll need a JRE installation of at least version 8 (it has been tested and runs on JRE 17 with no problems). You may need to set system/user environmental variables to ensure that your PATH includes the directory for the JRE executables. If you intend to compile the latest source, you'll need the Java SE Development Kit (also called the JDK)—at least JDK 8 is required, and it compiles with JDK 11 without any problems. Compilation of the source can be done without an IDE, but an Eclipse-compatible .project file and an Ant build directive are already provided to make this much easier. Alternatively, if you want the latest source but don't feel like installing a huge IDE, just install the Apache Ant build manager and run the build from the command line. Other IDEs can also be used, and project files for these may be provided later (if you create one for your favorite IDE, feel free to send it in).
 
-A common problem is not having your JDK or JRE installed or accessible. To
-check this, run `java` from a terminal or command prompt window. If you get
-some scroll describing its usage, then that part is properly setup. If not,
-then you either haven't installed it properly or forgot to set your
-environment's PATH variable. To ensure just the JDK is installed, do the same
-but with `javac`.  Java is good about backwards compatibility, so just install
-the latest version available.
-
-Another current issue is the discrepancies between Java versions <=8 and those
-9 and over.  If you install the latest version of the JDK (version 10 as of
-this writing), then the code won't compile due to Java 9's addition of the
-modules system.  A temporary fix to this is to use the "java9" branch of the
-code repo.  Switch to this branch with `git checkout java9` if using Git from
-the command line.  Alternatively, just install a copy of JDK 8 and ensure that
-JAVA_HOME points to it.  The project will soon officially switch over to Java
-9+ in short order, but many Unix variants still default to it in their package
-managers at the current time.
+A common problem is not having your JDK or JRE installed or accessible. To check this, run `java`(or `java -version`) from a terminal or command prompt window. If you get version info or usage output, then that part is properly set up. If not, then you either haven't installed it properly or forgot to set your environment's PATH variable. To ensure the JDK is installed, do the same with `javac` (or `javac -version`). Note that while the server runs fine on newer JREs like JRE 17, compiling the source is only confirmed to work cleanly up through JDK 11—so make sure `JAVA_HOME` and your `PATH` point to a supported JDK version (such as JDK 8 or JDK 11) when building.   
 
 The database requires an installation of a database management system
 (DBMS). Multiple DBMSes are supported by the data access layer, but MySQL or
